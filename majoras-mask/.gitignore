@@ -7,12 +7,14 @@
 !README_MIYOO.md
 !SETTINGS.md
 !decomp.patch
+!fr.patch
 !hh/
 !hh/**
 !miyoo/
 !miyoo/**
 !tools/
 !tools/*.sh
+!tools/*.py
 *.z64
 *.n64
 *.v64
